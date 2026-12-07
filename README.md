@@ -10,7 +10,7 @@ I build backend systems and web applications with **Python**, from REST APIs and
 - 🕷️ **Data & automation:** web scraping with Scrapy and Beautiful Soup, scheduled jobs with GitHub Actions
 - 🤖 **Currently exploring:** LLM integration with the Anthropic and OpenAI APIs, agents and tool use
 - 🎓 **Education:** Python Diploma and Big Data (UTN), Programming Technician (ISPC), Google Cloud Engineer training
-- 💬 **Open to:** backend ro
+- 💬 **Open to:** backend rol.
   
 ---
 
